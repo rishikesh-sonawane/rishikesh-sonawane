@@ -9,7 +9,9 @@
 ## 🚀 About Me
 
 - 🔧 Platform / DevOps Engineer with **4+ years** of experience  
-- 🌐 I run [Rishi Digital Co](https://rishidigitalco.com), a one-person web studio building websites for small businesses  
+- 🌐 I also design and build websites, from landing pages to online stores  
+- 🏆 AWS Certified Cloud Practitioner and two-time Top Talent Award winner at Persistent Systems (FY2024, FY2025)  
+- 🤝 Open to jobs and projects  
 - ☁️ Building scalable CI/CD infrastructure on AWS  
 - ⚙️ Terraform + GitHub Actions + Self-Hosted Runners enjoyer  
 - 💸 Reduced infra costs by **$160K+ annually**  
@@ -19,7 +21,7 @@
 - ☕ Runs on caffeine, logs, and trial & error
 
 
-[![Website](https://img.shields.io/badge/Website-Rishi_Digital_Co-black?style=for-the-badge)](https://rishidigitalco.com)
+[![Website](https://img.shields.io/badge/Website-rishidigitalco.com-black?style=for-the-badge)](https://rishidigitalco.com)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Rishikesh_Sonawane-black?style=for-the-badge)](https://rishikesh-sonawane.github.io/portfolio/)
 
@@ -56,6 +58,34 @@
 - 📈 Monitoring & Reliability Engineering  
 - 🔐 Secure GitHub Actions Workflows  
 - 🤖 AI-assisted engineering workflows  
+- 🎨 Website design and development  
+- 🔎 SEO, analytics and tracking  
+
+---
+
+## 💼 How I Can Help
+
+Whether you're hiring for a role or need a project done, here's what I can do:
+
+**Cloud & DevOps**
+
+- ☁️ AWS infrastructure, built and managed with Terraform  
+- 🔄 CI/CD pipelines with GitHub Actions and self-hosted runners  
+- 📦 Containers with Docker and Kubernetes  
+- 📈 Monitoring, dashboards and alerts with Datadog  
+- 💸 Cloud cost reduction  
+- ⚙️ Automation and internal tools in Python and Bash  
+
+**Web & Digital**
+
+- 🎨 Custom website design  
+- 💻 Web development: online stores, CMS, CRM, APIs and integrations  
+- 🔎 SEO and Google Business Profile  
+- 📣 Google and Meta ads  
+- 📊 Analytics and conversion tracking  
+- 🌐 Domains, hosting, business email, SSL and backups  
+
+📬 Have a role or a project in mind? [Message me on LinkedIn](https://linkedin.com/in/rishikeshsonawane1465) or [through my website](https://rishidigitalco.com/contact/).
 
 ---
 
@@ -81,7 +111,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishikesh_Sonawane-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rishikeshsonawane1465)
 
-[![Website](https://img.shields.io/badge/Website-Rishi_Digital_Co-black?style=for-the-badge)](https://rishidigitalco.com)
+[![Website](https://img.shields.io/badge/Website-rishidigitalco.com-black?style=for-the-badge)](https://rishidigitalco.com)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Rishikesh_Sonawane-black?style=for-the-badge)](https://rishikesh-sonawane.github.io/portfolio/)
 
