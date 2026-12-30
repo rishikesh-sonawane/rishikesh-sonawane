@@ -85,7 +85,8 @@ Whether you're hiring for a role or need a project done, here's what I can do:
 - 📊 Analytics and conversion tracking  
 - 🌐 Domains, hosting, business email, SSL and backups  
 
-📬 Have a role or a project in mind? [Message me on LinkedIn](https://linkedin.com/in/rishikeshsonawane1465) or [through my website](https://rishidigitalco.com/contact/).
+💼 Hiring for a role? [Message me on LinkedIn](https://linkedin.com/in/rishikeshsonawane1465).  
+📬 Have a project in mind? [Contact me through my website](https://rishidigitalco.com/contact/).
 
 ---
 
