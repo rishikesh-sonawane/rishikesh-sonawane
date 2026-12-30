@@ -9,6 +9,7 @@
 ## 🚀 About Me
 
 - 🔧 Platform / DevOps Engineer with **4+ years** of experience  
+- 🌐 I run [Rishi Digital Co](https://rishidigitalco.com), a one-person web studio building websites for small businesses  
 - ☁️ Building scalable CI/CD infrastructure on AWS  
 - ⚙️ Terraform + GitHub Actions + Self-Hosted Runners enjoyer  
 - 💸 Reduced infra costs by **$160K+ annually**  
@@ -17,6 +18,8 @@
 - 🐧 Linux believer  
 - ☕ Runs on caffeine, logs, and trial & error
 
+
+[![Website](https://img.shields.io/badge/Website-Rishi_Digital_Co-black?style=for-the-badge)](https://rishidigitalco.com)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Rishikesh_Sonawane-black?style=for-the-badge)](https://rishikesh-sonawane.github.io/portfolio/)
 
@@ -77,6 +80,8 @@
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishikesh_Sonawane-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rishikeshsonawane1465)
+
+[![Website](https://img.shields.io/badge/Website-Rishi_Digital_Co-black?style=for-the-badge)](https://rishidigitalco.com)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Rishikesh_Sonawane-black?style=for-the-badge)](https://rishikesh-sonawane.github.io/portfolio/)
 
